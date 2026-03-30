@@ -16,9 +16,15 @@ export interface PaginatedResponse<T> {
   totalPages: number;
 }
 
+export type SortOption = 'recommended' | 'price-low-high' | 'price-high-low' | 'newest';
+
 export interface FetchProductsParams {
   page?: number;
   limit?: number;
   category?: string;
   search?: string;
+  minPrice?: number;
+  maxPrice?: number;
+  inStock?: boolean;
+  sortBy?: SortOption;
 }
